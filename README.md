@@ -36,7 +36,7 @@ A Laravel 12.x application integrated with **Keycloak Single Sign-On (SSO)**. Us
 - PHP `>= 8.3`
 - Composer `>= 2.x`
 - MySQL `>= 8.0`
-- [Keycloak SSO](https://github.com/your-username/keycloak-sso) running on `http://localhost:8080`
+- [Keycloak SSO](https://github.com/funkyd3v/keycloak-sso) running on `http://localhost:8080`
 
 ---
 
@@ -45,7 +45,7 @@ A Laravel 12.x application integrated with **Keycloak Single Sign-On (SSO)**. Us
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/ecommerce-app.git
+git clone https://github.com/funkyd3v/ecommerce-app.git
 cd ecommerce-app
 ```
 
